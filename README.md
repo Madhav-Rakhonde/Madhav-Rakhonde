@@ -1,96 +1,160 @@
-<h1 align="center">Hi 👋, I'm Madhav Rakhonde</h1>
-<h3 align="center">🚀 Backend Developer | Java | Spring Boot</h3>
+<!-- Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6dd5ed&height=220&section=header&text=Madhav%20Rakhonde&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot&descSize=20&descAlignY=58" />
 
+<!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/Madhav-Rakhonde">
-    <img src="https://komarev.com/ghpvc/?username=Madhav-Rakhonde&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Backend+Developer+%E2%80%A2+Java+%2B+Spring+Boot;Co-Founder+%40+Govlyx+%F0%9F%87%AE%F0%9F%87%B3;Building+scalable+systems+that+solve+real+problems;Open+source+contributor+%40+Apache+HertzBeat" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Madhav-Rakhonde&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
+  <a href="https://github.com/Madhav-Rakhonde?tab=followers">
+    <img src="https://img.shields.io/github/followers/Madhav-Rakhonde?style=for-the-badge&logo=github&color=0e75b6" alt="followers" />
+  </a>
+  <a href="mailto:madhavrakhonde7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
   </a>
 </p>
 
 ---
 
-## 💡 About Me
+## 👨‍💻 About Me
 
-- 💻 Backend Developer focused on **Java & Spring Boot**
-- ⚙️ Skilled in building **RESTful APIs & scalable backend systems**
-- 🗄️ Strong understanding of **database design (MySQL)**
-- 🔄 Experience working on real-world backend projects
-- 📈 Continuously improving in **system design & clean architecture**
+```java
+public class Madhav {
+    String role     = "Backend Developer & Startup Co-Founder";
+    String focus    = "Java, Spring Boot, REST APIs, System Design";
+    String building = "Govlyx — hyperlocal civic-tech platform";
+    String studying = "B.Tech Computer Science (2027)";
+    String mission  = "Write clean code that scales";
+}
+```
+
+- 💻 Backend developer focused on **Java & Spring Boot**
+- ⚙️ I build **secure REST APIs and real-time systems** (Spring Security, JWT, WebSocket)
+- 🗄️ Solid with **database design** (PostgreSQL, MySQL)
+- 🚀 **CEO & Co-Founder of [Govlyx](https://govlyx.com)** — a student-founded civic-tech startup, live and launched
+- 🌍 Merged my first **open-source PR** into **Apache HertzBeat**
+- 📈 Always levelling up in **system design & clean architecture**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🚀 Backend
+**🚀 Backend**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring" />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven" />
 </p>
 
-### 🗄️ Database
+**🗄️ Database**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
 </p>
 
-### 🎨 Frontend (Basic)
+**🎨 Frontend**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=react" />
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,vite" />
 </p>
 
-### 🧰 Tools & Technologies
+**🧰 Tools**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,maven" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vercel" />
 </p>
 
 ---
 
 ## 📌 Featured Projects
 
-### 🔹 Govlyx Backend
-- Backend system designed for integrating and managing APIs  
-- Focused on **efficient request handling and structured data flow**  
-- Built using **Spring Boot and REST architecture**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🏛️ [Govlyx](https://govlyx.com)
+*Hyperlocal civic-tech platform — live at govlyx.com*
+
+Citizens report local issues, ask neighbourhood questions and speak up safely under a pseudonymous identity, all scoped to where they live.
+
+- 📍 Pincode-based hyperlocal feed & issue tracking
+- 🔐 Spring Security + JWT, privacy-first design
+- 💬 Real-time chat over WebSocket (STOMP)
+- 🏢 Department dashboard for transparency
+
+`Java` `Spring Boot` `PostgreSQL` `React` `WebSocket`
+
+   </td>
+   <td width="50%" valign="top">
+
+### 📁 DocBox
+*Document management system with 5-level RBAC*
+
+A backend-first system to store, organise and securely share documents, with fine-grained access control.
+
+- 🔑 Five-level role-based access control
+- 🗂️ Structured storage & clean data handling
+- 🧱 Emphasis on clean, layered backend design
+
+`Java` `Spring Boot` `REST API` `RBAC`
+
+   </td>
+  </tr>
+</table>
 
 ---
 
-### 🔹 Docbox
-- Backend system for **managing and organizing user documents**  
-- Designed for **efficient data handling and structured storage**  
-- Emphasis on **clean backend design**
+## 🌍 Open Source
+
+| Project | Contribution | Status |
+|---------|--------------|--------|
+| [Apache HertzBeat](https://github.com/apache/hertzbeat) | [PR #4418](https://github.com/apache/hertzbeat/pull/4418) — fixed `queryLanguage` missing from alert rule export/import | ✅ Merged |
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Madhav-Rakhonde&show_icons=true&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Madhav-Rakhonde&show_icons=true&hide_border=true&theme=default&count_private=true" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhav-Rakhonde&layout=compact&hide_border=true" width="48%" />
 </p>
 
----
-
-## 🤝 Connect With Me
-
-<p>
-  📧 Email: <a href="mailto:madhavrakhonde7@gmail.com">madhavrakhonde7@gmail.com</a><br>
-  💻 GitHub: <a href="https://github.com/Madhav-Rakhonde">Madhav-Rakhonde</a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Madhav-Rakhonde&hide_border=true" width="70%" />
 </p>
 
 ---
 
-## 🚀 Goals
+## 🎯 Goals
 
-- Build **high-performance backend systems**
-- Work on **scalable real-world applications**
-- Grow as a **professional software developer**
-
----
-
-## ⭐ Support
-
-If you like my work, consider giving a ⭐ to my repositories!
+- 🚀 Build **high-performance backend systems**
+- 🌐 Work on **scalable, real-world applications**
+- 📚 Grow into a **well-rounded professional software engineer**
+- 🤝 Keep contributing to **open source**
 
 ---
+
+## 🤝 Let's Connect
 
 <p align="center">
-  <b>“Building scalable backend systems that solve real-world problems.”</b>
+  <a href="mailto:madhavrakhonde7@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Madhav-Rakhonde">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://govlyx.com">
+    <img src="https://img.shields.io/badge/Govlyx-0E75B6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
+
+<p align="center">
+  <i>"Building scalable backend systems that solve real-world problems."</i>
+</p>
+
+<p align="center">⭐ If you like my work, consider giving my repositories a star!</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6dd5ed,100:0e75b6&height=120&section=footer" />
