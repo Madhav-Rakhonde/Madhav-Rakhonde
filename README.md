@@ -114,7 +114,11 @@ A backend-first system to store, organise and securely share documents, with fin
 <!--MERGED_PRS_START-->
 | Project | Contribution | Status |
 |---------|--------------|--------|
-| [apache/hertzbeat](https://github.com/apache/hertzbeat) | [PR #4418](https://github.com/apache/hertzbeat/pull/4418) — fixed `queryLanguage` missing from alert rule export/import | ✅ Merged |
+| [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5177](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5177) — Return error status on batch test reassignment failure | ✅ Merged |
+| [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #4964](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4964) — Expose clinical interpretation in DiagnosticReport and Observation | ✅ Merged |
+| [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #4936](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4936) — fix(fhir): filter out internal notes from ServiceRequest.note (#4900) | ✅ Merged |
+| [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #4920](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4920) — fix(notifications): prevent STAT notification test name accumulation across users (#4862) | ✅ Merged |
+| [apache/hertzbeat](https://github.com/apache/hertzbeat) | [PR #4418](https://github.com/apache/hertzbeat/pull/4418) — fix(alerter): include queryLanguage field in alert define export and import (#4256) | ✅ Merged |
 <!--MERGED_PRS_END-->
 
 ---
