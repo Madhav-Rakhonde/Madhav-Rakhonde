@@ -109,16 +109,20 @@ A backend-first system to store, organise and securely share documents, with fin
 
 ## 🌍 Open Source
 
+> This table updates automatically (every 6 hours) with my merged PRs in other people's repositories.
+
+<!--MERGED_PRS_START-->
 | Project | Contribution | Status |
 |---------|--------------|--------|
-| [Apache HertzBeat](https://github.com/apache/hertzbeat) | [PR #4418](https://github.com/apache/hertzbeat/pull/4418) — fixed `queryLanguage` missing from alert rule export/import | ✅ Merged |
+| [apache/hertzbeat](https://github.com/apache/hertzbeat) | [PR #4418](https://github.com/apache/hertzbeat/pull/4418) — fixed `queryLanguage` missing from alert rule export/import | ✅ Merged |
+<!--MERGED_PRS_END-->
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Madhav-Rakhonde&show_icons=true&hide_border=true&theme=default&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Madhav-Rakhonde&show_icons=true&hide_border=true&theme=default&count_private=true&show=prs_merged" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhav-Rakhonde&layout=compact&hide_border=true" width="48%" />
 </p>
 
