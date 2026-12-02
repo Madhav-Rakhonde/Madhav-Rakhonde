@@ -115,7 +115,9 @@ A backend-first system to store, organise and securely share documents, with fin
 | Project | Contribution | Status |
 |---------|--------------|--------|
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5177](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5177) — Return error status on batch test reassignment failure | ✅ Merged |
+| [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5145](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5145) — Fix retrieval and update of existing sample entity in persistSampleData | ✅ Merged |
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5082](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5082) — Eliminate cross-request state leakage and ensure thread safety | ✅ Merged |
+| [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #4982](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4982) — Adopt imported QuestionnaireResponse for eOrders accessioning | ✅ Merged |
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #4964](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4964) — Expose clinical interpretation in DiagnosticReport and Observation | ✅ Merged |
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #4936](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4936) — fix(fhir): filter out internal notes from ServiceRequest.note (#4900) | ✅ Merged |
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #4920](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4920) — fix(notifications): prevent STAT notification test name accumulation across users (#4862) | ✅ Merged |
