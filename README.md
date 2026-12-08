@@ -114,6 +114,7 @@ A backend-first system to store, organise and securely share documents, with fin
 <!--MERGED_PRS_START-->
 | Project | Contribution | Status |
 |---------|--------------|--------|
+| [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5204](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5204) — fix(qc): prevent unjudged run controls from passing test verdict (#5186) | ✅ Merged |
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5177](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5177) — Return error status on batch test reassignment failure | ✅ Merged |
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5145](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5145) — Fix retrieval and update of existing sample entity in persistSampleData | ✅ Merged |
 | [DIGI-UW/OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [PR #5082](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/5082) — Eliminate cross-request state leakage and ensure thread safety | ✅ Merged |
